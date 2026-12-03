@@ -1,0 +1,6 @@
+            Model       R2     MAE_INR    RMSE_INR
+Linear Regression 0.590605 3466.621751 4403.592489
+    Decision Tree 0.470612 3987.585680 5007.523124
+    Random Forest 0.548877 3643.081027 4622.566820
+26-week one-step MAE: INR 1,491.45
+Outputs: results

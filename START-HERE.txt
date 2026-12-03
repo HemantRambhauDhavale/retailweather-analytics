@@ -1,0 +1,26 @@
+RetailWeather Analytics — portfolio package
+
+This ZIP extracts to one project folder: retailweather-analytics/.
+Use Git commands below to publish the project. The nested academic-originals-private/ folder is excluded by .gitignore.
+Do NOT manually upload academic-originals-private/ through the GitHub website; .gitignore does not protect browser uploads. The private originals are for local reference only; those original documents contain personal enrollment IDs and historical results. All seven supplied files are preserved unchanged there, grouped by reports, poster and presentation.
+
+Suggested GitHub repository name: retailweather-analytics
+Suggested description: Reproducible Python analytics of synthetic weekly retail sales, weather associations, chronological regression and a forecasting baseline.
+
+Use Git rather than browser drag-and-drop to preserve hidden .github and .gitignore files.
+1. Create an empty GitHub repository (no auto-generated README).
+2. Open a terminal in retailweather-analytics/.
+3. Run the following commands, substituting the URL copied from your own repository:
+   git init
+   git add .
+   git status
+   Confirm academic-originals-private/ is absent from staged files before committing.
+   git commit -m "Add reproducible retail weather analytics portfolio"
+   git branch -M main
+   git remote add origin YOUR_REPOSITORY_URL
+   git push -u origin main
+4. Confirm README displays, figures load and Actions passes.
+
+Before public release: confirm team/academic publication permission, verify your individual contributions, review all public files and choose any repository license only with appropriate rights. The code is a reconstructed and extended implementation, with AI assistance; do not claim that every part was written independently.
+
+FINAL UPDATE: The public folder includes the original classroom group photograph (privacy-cropped, no AI-generated detail) and a privacy-redacted vector copy of the A1 competition poster. Confirm teammate consent for the group photo before public publication. The original image including its location overlay is retained only in the private archive.
